@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>پیکره، میدان و حافظه — کتاب هنری سارو | نسخهٔ کلکسیونی</title>
+<meta name="description" content="کتاب هنری دوزبانهٔ پیکره، میدان و حافظه نوشتهٔ محمود کهن‌سال (سارو): ای‌بوک، شومیز چاپ بر اساس سفارش و نسخهٔ کلکسیونی شماره‌دار با جلد گالینگور، قلمدان کشویی و بسته‌بندی وکیوم.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0e0b08; --panel:#171208; --panel2:#1c1610;
+  --gold:#c9a227; --gold2:#e3c25c;
+  --parch:#efe6d2; --mut:#b3a388; --mut2:#8a7d64;
+  --teal:#37a79c; --line:rgba(201,162,39,.22);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--ink); color:var(--parch);
+  font-family:'Vazirmatn',Tahoma,sans-serif;
+  line-height:1.9; font-size:clamp(15px,2.6vw,17px);
+}
+.wrap{max-width:1060px;margin:0 auto;padding:0 clamp(14px,4vw,28px)}
+/* ── نوار بالا ── */
+.topbar{
+  position:sticky;top:0;z-index:10;
+  background:rgba(14,11,8,.92);backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--line);
+}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:58px}
+.topbar a{color:var(--gold2);text-decoration:none;font-size:14px}
+.topbar .brand{color:var(--parch);font-weight:800;font-size:15px}
+/* ── قهرمان ── */
+.hero{padding:clamp(30px,7vw,64px) 0 clamp(20px,4vw,36px)}
+.hero .wrap{display:grid;grid-template-columns:1fr;gap:clamp(18px,4vw,34px);align-items:center}
+@media(min-width:760px){.hero .wrap{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+.coverbox{
+  max-width:340px;margin:0 auto;width:100%;
+  border:1px solid var(--line);border-radius:10px;overflow:hidden;
+  box-shadow:0 18px 50px rgba(0,0,0,.55);
+}
+.coverbox img{display:block;width:100%;height:auto;max-width:100%}
+.kicker{color:var(--teal);font-size:13px;letter-spacing:.14em;font-weight:600;margin-bottom:10px}
+h1{font-size:clamp(26px,6.4vw,44px);font-weight:800;line-height:1.5;color:var(--parch)}
+.en-title{color:var(--mut);font-size:clamp(14px,3vw,18px);margin-top:6px;letter-spacing:.04em}
+.lede{color:var(--mut);margin-top:14px;max-width:56ch}
+.badge{
+  display:inline-block;margin-top:16px;padding:6px 14px;border-radius:99px;
+  border:1px solid var(--line);color:var(--gold2);font-size:13px;background:var(--panel);
+}
+/* ── کارت‌های نسخه ── */
+section{padding:clamp(26px,6vw,48px) 0}
+h2{font-size:clamp(20px,4.6vw,28px);font-weight:800;margin-bottom:6px}
+.sub{color:var(--mut);margin-bottom:clamp(16px,4vw,26px)}
+.ladder{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:12px;
+  padding:clamp(16px,3.5vw,24px);display:flex;flex-direction:column;gap:10px;position:relative;
+}
+.card.feature{border-color:var(--gold);background:var(--panel2);box-shadow:0 0 0 1px var(--line),0 14px 40px rgba(201,162,39,.08)}
+.tag{position:absolute;top:-12px;inset-inline-start:16px;background:var(--gold);color:#1a1405;font-size:12px;font-weight:800;padding:3px 12px;border-radius:99px}
+.opt{font-size:14px;color:var(--teal);font-weight:600}
+.price{font-size:clamp(26px,5.5vw,34px);font-weight:800;color:var(--gold2)}
+.price small{font-size:14px;color:var(--mut);font-weight:400}
+.card p{color:var(--mut);font-size:14.5px;flex:1}
+.btn{
+  display:block;text-align:center;text-decoration:none;border-radius:9px;
+  padding:11px 16px;font-weight:700;font-size:14.5px;border:1px solid var(--line);
+  color:var(--parch);transition:.2s;
+}
+.btn:hover{border-color:var(--gold2)}
+.btn.primary{background:var(--gold);color:#1a1405;border-color:var(--gold)}
+.btn.primary:hover{background:var(--gold2)}
+.btn.soon{opacity:.55;cursor:not-allowed}
+.soon-note{font-size:12px;color:var(--mut2);text-align:center}
+/* ── مشخصات ── */
+.spec{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px}
+.spec .col{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:clamp(14px,3vw,22px)}
+.spec h3{color:var(--gold2);font-size:16px;margin-bottom:10px}
+.spec ul{list-style:none}
+.spec li{padding:7px 0;border-bottom:1px dashed var(--line);color:var(--mut);font-size:14.5px}
+.spec li:last-child{border-bottom:none}
+.spec li b{color:var(--parch);font-weight:600}
+/* ── جدول ── */
+.tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+table{width:100%;border-collapse:collapse;min-width:520px;background:var(--panel)}
+th,td{padding:10px 14px;text-align:right;font-size:14.5px;border-bottom:1px solid var(--line)}
+th{color:var(--gold2);background:var(--panel2);white-space:nowrap}
+td{color:var(--mut)}
+td b{color:var(--parch)}
+tr:last-child td{border-bottom:none}
+/* ── پرسش‌ها ── */
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:700;color:var(--parch)}
+.faq details p{color:var(--mut);margin-top:10px;font-size:14.5px}
+/* ── پانوشت ── */
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mut2);font-size:13.5px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+footer a{color:var(--gold2);text-decoration:none}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="brand">سارو — مجسمه‌ساز</span>
+    <a href="index.html">↩ بازگشت به سایت اصلی</a>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <figure class="coverbox">
+      <img src="media/book/cover-front.jpg" alt="طرح جلد کتاب پیکره، میدان و حافظه — پیکرهٔ برنزی شاه روی تخت">
+    </figure>
+    <div>
+      <div class="kicker">BOOK · FIGURE, SQUARE AND MEMORY</div>
+      <h1>پیکره، میدان و حافظه</h1>
+      <div class="en-title">Figure, Square, and Memory — by Mahmoud Kohansal (SARO)</div>
+      <p class="lede">
+        کتاب هنری دوزبانه (فارسی/انگلیسی) دربارهٔ پیکره‌سازی، میدان شهری و هویت معاصر ایران؛
+        ۱۰۲ صفحه در قطع ۶×۹ اینچ، با نثر تحلیلی و تجربهٔ مستقیم کارگاه مجسمه‌سازی.
+        این صفحه سه راه رسیدن به کتاب را نشان می‌دهد: ای‌بوک، شومیز چاپ بر اساس سفارش،
+        و <b style="color:var(--gold2)">نسخهٔ کلکسیونی شماره‌دار</b> که فقط از همین سایت قابل خرید است.
+      </p>
+      <span class="badge">تیراژ کلکسیونی: ۱۰۰ نسخهٔ شماره‌دار + امضای هنرمند — پیش‌خرید باز است</span>
+    </div>
+  </div>
+</header>
+
+<section id="options">
+  <div class="wrap">
+    <h2>سه نسخه، یک کتاب</h2>
+    <p class="sub">از خوانندهٔ سریع تا مجموعه‌دار؛ لینک خرید آمازون پس از تأیید نهایی پلتفرم در همین کارت‌ها فعال می‌شود.</p>
+    <div class="ladder">
+      <div class="card">
+        <span class="opt">ای‌بوک کیندل</span>
+        <div class="price">$9.99 <small>دلار</small></div>
+        <p>همین کتاب در کیندل آمازون؛ خواندن فوری روی همهٔ دستگاه‌ها. پس از تأیید آمازون، دکمهٔ خرید مستقیم فعال می‌شود.</p>
+        <a class="btn soon" aria-disabled="true">به‌زودی — پس از تأیید آمازون</a>
+        <span class="soon-note">تاریخ فعال‌سازی در صفحهٔ «تازه‌ترین‌ها» اعلام می‌شود</span>
+      </div>
+      <div class="card">
+        <span class="opt">شومیز — چاپ بر اساس سفارش آمازون</span>
+        <div class="price">$17.99 <small>دلار</small></div>
+        <p>چاپ و ارسال توسط آمازون به سراسر جهان؛ مناسب خواندن روزمره و کتابخانه. لینک افیلیت فعال می‌شود تا سود هنرمند هم تأمین شود.</p>
+        <a class="btn soon" aria-disabled="true">به‌زودی — پس از تأیید آمازون</a>
+        <span class="soon-note">ارائهٔ جهانی با موجودی نامحدود</span>
+      </div>
+      <div class="card feature">
+        <span class="tag">پیشنهاد کلکسیونی</span>
+        <span class="opt">پک کلکسیونی شماره‌دار — فقط از این سایت</span>
+        <div class="price">$45 <small>دلار / معادل تومان با نرخ روز</small></div>
+        <p>
+          جلد گالینگور مقوایی با روکش چاپی طرح جلد و لمینت سرد مات،
+          قاب مقوایی کشویی (قلمدان) با همان لمینت، بسته‌بندی وکیوم و کارت گواهی —
+          شمارهٔ دست‌نویس و امضای هنرمند. مناسب مجموعه‌داران، نمایشگاه‌ها و هدیه.
+        </p>
+        <a class="btn primary" href="mailto:darya2078@gmail.com?subject=%D9%BE%DB%8C%D8%B4%E2%80%8C%D8%AE%D8%B1%DB%8C%D8%AF%20%D9%86%D8%B3%D8%AE%D9%87%E2%80%8C%DB%8C%20%DA%A9%D9%84%DA%A9%D8%B3%DB%8C%D9%88%D9%86%DB%8C%20%D9%BE%DB%8C%DA%A9%D8%B1%D9%87&body=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D9%85%DB%8C%E2%80%8C%D8%AE%D9%88%D8%A7%D9%87%D9%85%20%DB%8C%DA%A9%20%D9%86%D8%B3%D8%AE%D9%87%20%D8%A7%D8%B2%20%D9%BE%DA%A9%20%DA%A9%D9%84%DA%A9%D8%B3%DB%8C%D9%88%D9%86%DB%8C%20%D9%BE%DB%8C%DA%A9%D8%B1%D9%87%20%D8%B1%D8%A7%20%D9%BE%DB%8C%D8%B4%E2%80%8C%D8%AE%D8%B1%DB%8C%D8%AF%20%DA%A9%D9%86%D9%85.%20%D9%84%D8%B7%D9%81%D8%A7%20%D8%B4%D9%85%D8%A7%D8%B1%D9%87%E2%80%8C%DB%8C%20%D9%86%D8%B3%D8%AE%D9%87%20%D9%88%20%D8%B1%D8%A7%D9%87%20%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA%20%D8%B1%D8%A7%20%D8%A7%D8%B9%D9%84%D8%A7%D9%85%20%DA%A9%D9%86%DB%8C%D8%AF.">پیش‌خرید پک کلکسیونی</a>
+        <span class="soon-note">ثبت درخواست با ایمیل؛ لینک پرداخت پس از تأیید برایتان ارسال می‌شود</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="specs">
+  <div class="wrap">
+    <h2>مشخصات نسخهٔ کلکسیونی</h2>
+    <p class="sub">بر اساس پروپوزال فنی دسامبر ۲۰۲۶؛ اعداد نهایی پس از پروتوتایپ صحافی تأیید می‌شود.</p>
+    <div class="spec">
+      <div class="col">
+        <h3>کتاب</h3>
+        <ul>
+          <li><b>قطع:</b> ۶×۹ اینچ (۱۵۲×۲۲۸ میلی‌متر)</li>
+          <li><b>داخل:</b> ۱۰۲ صفحه، کاغذ کرت گلاسه ۱۵۷ گرم</li>
+          <li><b>جلد:</b> گالینگور مقوایی، تختهٔ گری‌بورد ~۲٫۵ میلی‌متر</li>
+          <li><b>روکش:</b> چاپ چهار رنگ طرح جلد + لمینت سرد مات</li>
+          <li><b>عطف:</b> ~۹ میلی‌متر، چسبی گرم</li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3>قلمدان و بسته‌بندی</h3>
+        <ul>
+          <li><b>قاب کشویی:</b> گری‌بورد ۲ میلی‌متر، پوشش چاپی هم‌سبک + لمینت سرد مات</li>
+          <li><b>ریبون:</b> پارچه‌ای برای بیرون کشیدن کتاب</li>
+          <li><b>بسته‌بندی:</b> وکیوم نرم + کارت گواهی داخل پک</li>
+          <li><b>وزن پک:</b> حدود ۷۳۰ گرم (ارسال جدا محاسبه می‌شود)</li>
+          <li><b>شماره‌گذاری:</b> دست‌نویس روی صفحهٔ عنوان، هم‌شماره با کارت گواهی</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="compare">
+  <div class="wrap">
+    <h2>مقایسهٔ سه نسخه</h2>
+    <p class="sub">ارقام سود صرفاً برای شفافیت با مجموعه‌داران منتشر می‌شود؛ سود کتاب به تولید نسخه‌های بعدی می‌رود.</p>
+    <div class="tblwrap">
+      <table>
+        <thead><tr><th>نسخه</th><th>قیمت</th><th>موجودیت</th><th>امضا و شماره</th><th>ارسال</th></tr></thead>
+        <tbody>
+          <tr><td><b>ای‌بوک کیندل</b></td><td>$9.99</td><td>نامحدود</td><td>—</td><td>فوری، دیجیتال</td></tr>
+          <tr><td><b>شومیز POD</b></td><td>$17.99</td><td>نامحدود (چاپ با سفارش)</td><td>—</td><td>سراسر جهان از آمازون</td></tr>
+          <tr><td><b>پک کلکسیونی</b></td><td><b>$45</b></td><td><b>۱۰۰ نسخهٔ شماره‌دار</b></td><td><b>✔ دست‌نویس</b></td><td>از کارگاه هنرمند + وکیوم</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="wrap">
+    <h2>پرسش‌های پرتکرار</h2>
+    <p class="sub">اگر پاسخ‌تان اینجا نبود، یک ایمیل بزنید؛ خودم جواب می‌دهم.</p>
+    <details>
+      <summary>پیش‌خرید چطور کار می‌کند؟</summary>
+      <p>دکمهٔ «پیش‌خرید پک کلکسیونی» یک ایمیل آماده برای شما باز می‌کند؛ ارسالش کنید تا شمارهٔ نسخهٔ در دسترس شما ثبت شود و لینک پرداخت (درگاه ریالی یا پرداخت بین‌المللی) برایتان ارسال شود. تخصیص شماره‌ها به ترتیب درخواست است و در دفتر تیراژ ثبت می‌شود.</p>
+    </details>
+    <details>
+      <summary>پک کلکسیونی کی و چطور می‌رسد؟</summary>
+      <p>تولید پس از تأیید پروتوتایپ صحافی شروع می‌شود؛ زمان‌بندی دقیق تحویل پس از نهایی شدن قرارداد صحافی در همین صفحه و در شبکه‌های اجتماعی اعلام می‌گردد. ارسال داخل ایران با پست پیشتاز و ارسال بین‌المللی با هزینهٔ جداگانه انجام می‌شود؛ وزن پک حدود ۷۳۰ گرم است.</p>
+    </details>
+    <details>
+      <summary>نسخهٔ آمازون چه زمانی فعال می‌شود؟</summary>
+      <p>فایل داخلی کتاب آماده و بازرسی فنی شده است؛ پس از ساخت کاور و تأیید آمازون (معمولاً تا ۷۲ ساعت)، لینک ای‌بوک و شومیز در همین صفحه قرار می‌گیرد و اعلام می‌شود.</p>
+    </details>
+    <details>
+      <summary>کتاب برای نشر داخلی هم ثبت می‌شود؟</summary>
+      <p>تیراژ کلکسیونی به‌صورت محدود و مستقیم از هنرمند عرضه می‌شود. اگر در آینده چاپ تجاری داخلی انجام شود، مجوزها و جزئیات آن به‌موقع در همین صفحه اعلام خواهد شد.</p>
+    </details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© محمود کهن‌سال (سارو) — تمام حق‌وقی محفوظ است</span>
+    <span><a href="index.html">sarorobat.github.io</a> | darya2078@gmail.com</span>
+  </div>
+</footer>
+
+</body>
+</html>

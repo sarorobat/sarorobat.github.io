@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>آناتومی برای مجسمه‌سازان — پنجرهٔ ورق‌خور | برگردان دوزبانهٔ محمود کهنسال سارو</title>
+<meta name="description" content="پنجرهٔ ورق‌خورِ «آناتومی برای مجسمه‌سازان» (اولدیس زارینش، ۲۰۱۴) — معرفی، گزیدهٔ مفاهیم کلیدی و برگردانِ دوزبانه به قلمِ محمود کهنسال ساروکلایی (سارو)، مجسمه‌ساز. ورق بزن، مثل کتابِ کاغذی.">
+<meta property="og:title" content="آناتومی برای مجسمه‌سازان — پنجرهٔ ورق‌خور سارو">
+<meta property="og:description" content="ورق بزن و بخوان: برگردان دوزبانهٔ مفاهیم کلیدی «Anatomy for Sculptors» — به قلمِ مجسمه‌ساز، از دلِ کارگاه.">
+<style>
+:root{--bg:#0e1621;--bg2:#141f2d;--ink:#eaf1f8;--muted:#9fb3c8;--gold:#ffd86e;--accent:#4da3ff;--card:#182635;--line:rgba(255,255,255,.08);--paper:#fdf9ef;--pink:#2b2617;--pline:#d9cdac}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:linear-gradient(180deg,var(--bg),var(--bg2));color:var(--ink);font-family:'Vazirmatn',Tahoma,'Segoe UI',sans-serif;min-height:100vh;display:flex;flex-direction:column}
+a{color:var(--accent)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px;width:100%}
+header.site{border-bottom:1px solid var(--line);background:rgba(0,0,0,.25)}
+header.site .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px}
+.brand{font-weight:800;font-size:clamp(1rem,2.8vw,1.35rem)}
+.brand small{display:block;color:var(--muted);font-weight:400;font-size:.72rem;letter-spacing:.03em}
+.bar a{color:var(--accent);text-decoration:none;margin-inline-start:14px;font-size:.92rem}
+.hero{padding:20px 0 6px;text-align:center}
+.hero h1{font-size:clamp(1.4rem,4.5vw,2.2rem);margin:.15em 0;color:var(--gold)}
+.hero .sub{color:var(--muted);font-size:clamp(.88rem,2.2vw,1.02rem);line-height:1.9}
+.hero .by{margin-top:6px;font-size:.9rem;color:var(--ink);opacity:.92}
+.stagebar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;padding:10px 0 4px}
+.btn{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 16px;cursor:pointer;font-family:inherit;font-size:.95rem;text-decoration:none;display:inline-block}
+.btn:hover{border-color:var(--gold);color:var(--gold)}
+/* ── book ── */
+.bookarea{flex:1;display:flex;align-items:stretch;justify-content:center;padding:10px 12px 18px}
+.book{position:relative;width:min(760px,100%);background:linear-gradient(105deg,#fffdf6,var(--paper));color:var(--pink);border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.55),inset 0 0 60px rgba(160,130,60,.10);display:flex;flex-direction:column;overflow:hidden}
+.book::before{content:'';position:absolute;inset-inline-start:0;top:0;bottom:0;width:9px;background:linear-gradient(90deg,rgba(90,70,20,.30),rgba(255,255,255,.10));pointer-events:none}
+.page{flex:1;padding:clamp(20px,4vw,44px) clamp(20px,4.5vw,48px);overflow-y:auto;font-size:clamp(.92rem,2.1vw,1.03rem);line-height:2.1;scrollbar-width:thin}
+.page .k{color:#8a6d1f;font-size:.8rem;letter-spacing:.06em;margin-bottom:10px}
+.page h2{font-size:clamp(1.15rem,3.2vw,1.5rem);color:#4a3a1c;margin:0 0 14px;border-right:4px solid #a8862f;padding-right:12px;line-height:1.8}
+.page p{margin:0 0 13px;text-align:justify}
+.page .en{direction:ltr;text-align:left;color:#5a5140;font-style:italic;font-size:.93em;line-height:1.95;border-top:1px dashed var(--pline);padding-top:12px;margin-top:6px}
+.page .en p{text-align:left}
+.page blockquote{margin:14px 0;padding:14px 18px;border-right:4px solid #a8862f;background:rgba(168,134,47,.10);border-radius:8px}
+.page blockquote p{margin:0 0 8px}
+.page blockquote p:last-child{margin:0}
+.page img{max-width:100%;height:auto;border-radius:10px;border:1px solid var(--pline);display:block;margin:8px auto}
+.page .cap{color:#7a6f52;font-size:.85rem;text-align:center;margin-top:8px}
+.page table{border-collapse:collapse;width:100%;margin:10px 0;font-size:.88em}
+.page table td{border:1px solid var(--pline);padding:7px 10px;vertical-align:top}
+.page table tr:nth-child(odd) td{background:rgba(168,134,47,.05)}
+.page ol{margin:0 22px 12px 0;padding:0}
+.page ol li{margin-bottom:8px}
+.page .cover-p{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;height:100%;overflow-y:auto}
+.page .cover-p .ser{color:#8a6d1f;font-size:.85rem;letter-spacing:.12em}
+.page .cover-p .big{font-weight:800;font-size:clamp(1.6rem,5vw,2.5rem);color:#4a3a1c;margin:14px 0 6px;line-height:1.7}
+.page .cover-p .big-en{font-family:Georgia,serif;font-style:italic;color:#7a6f52;font-size:clamp(1rem,3vw,1.3rem);direction:ltr}
+.page .cover-p .auth{margin-top:18px;font-size:1.02rem}
+.page .cover-p .tr{margin-top:6px;color:#7a6f52;font-size:.95rem;line-height:2}
+.page .cover-p .rule{width:120px;height:3px;background:linear-gradient(90deg,transparent,#a8862f,transparent);margin:18px auto}
+/* flip animation */
+#flipfx{position:absolute;inset:0;background:linear-gradient(105deg,#fffdf6,#e9e2cd);transform-origin:right center;transform-style:preserve-3d;pointer-events:none;opacity:0;z-index:3;border-radius:14px}
+#flipfx.turn{animation:flip .5s ease-in-out}
+@keyframes flip{0%{opacity:1;transform:rotateY(0)}100%{opacity:1;transform:rotateY(-108deg)}}
+/* bottom controls */
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;padding:12px;border-top:1px solid var(--pline);background:rgba(168,134,47,.08)}
+.cbtn{background:#fffdf6;color:#4a3a1c;border:1px solid var(--pline);border-radius:10px;padding:9px 18px;cursor:pointer;font-family:inherit;font-size:.95rem}
+.cbtn:hover:not(:disabled){border-color:#a8862f;color:#8a6d1f}
+.cbtn:disabled{opacity:.4;cursor:default}
+#count{color:#5a5140;font-size:.9rem;min-width:110px;text-align:center}
+.dots{display:flex;gap:5px;flex-wrap:wrap;justify-content:center;max-width:300px}
+.dot{width:8px;height:8px;border-radius:50%;background:#d9cdac;cursor:pointer;border:0;padding:0}
+.dot.on{background:#a8862f}
+footer.sitef{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text-align:center;padding:16px 10px 24px;line-height:2}
+/* toc overlay */
+#toc{position:fixed;inset:0;background:rgba(5,10,16,.85);display:none;z-index:60;align-items:center;justify-content:center;padding:18px}
+#toc.open{display:flex}
+#toc .panel{background:var(--paper);color:var(--pink);border-radius:14px;max-width:560px;width:100%;max-height:82vh;overflow-y:auto;padding:22px 26px}
+#toc h3{margin:0 0 12px;color:#4a3a1c;font-size:1.1rem}
+#toc ul{list-style:none;margin:0;padding:0}
+#toc li{padding:9px 6px;border-bottom:1px dashed var(--pline);cursor:pointer;font-size:.95rem}
+#toc li:hover{color:#8a6d1f;background:rgba(168,134,47,.07)}
+@media (max-width:640px){.page{line-height:2}.dots{max-width:180px}}
+.zone{position:absolute;top:0;bottom:118px;width:11%;z-index:2;cursor:pointer}
+#zL{left:0}
+#zR{right:0}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<div class="brand">پنجرهٔ ورق‌خور — آناتومی برای مجسمه‌سازان<small>The Flipbook Window — Anatomy for Sculptors · bilingual edition</small></div>
+<nav class="bar"><a href="https://sarorobat.github.io/">خانه</a><a href="/library/digital.html">کتابخانهٔ ورق‌خور</a><a href="post-20.html">متنِ کامل دفتر</a></nav>
+</div></header>
+
+<div class="wrap hero">
+<h1>آناتومی برای مجسمه‌سازان</h1>
+<div class="sub">«Anatomy for Sculptors — Understanding the Human Figure» · اولدیس زارینش، ریگا ۲۰۱۴ — معرفی و گزیدهٔ مفاهیمِ کلیدی، به دو زبان</div>
+<div class="by">✍️ برگردانِ دوزبانه به قلمِ خودِ مجسمه‌ساز: محمود کهنسال ساروکلایی (سارو) — نه ماشینی، نه کپی</div>
+</div>
+
+<div class="wrap stagebar">
+<button class="btn" id="tocbtn">☰ فهرست</button>
+<a class="btn" href="post-20.html">متنِ کاملِ این دفتر ↗</a>
+<a class="btn" href="digital.html">بازگشت به قفسه</a>
+</div>
+
+<div class="bookarea">
+<div class="book" id="book">
+  <div class="page" id="pg"></div>
+  <div class="zone" id="zL" title="ورق بعدی"></div>
+  <div class="zone" id="zR" title="ورق پیشین"></div>
+  <div id="flipfx"></div>
+  <div class="controls">
+    <button class="cbtn" id="next">ورق بعدی ›</button>
+    <span id="count"></span>
+    <button class="cbtn" id="prev">‹ ورق پیشین</button>
+  </div>
+  <div class="controls"><div class="dots" id="dots"></div></div>
+</div>
+</div>
+
+<div id="toc"><div class="panel"><h3>فهرستِ کتاب</h3><ul id="toclist"></ul></div></div>
+
+<footer class="sitef">دفتر سوم «کتابخانهٔ پیکرتراش» — برگردان دوزبانه: محمود کهنسال ساروکلایی (سارو) · اثرِ اصلی: anatomy4sculptors.com — © Anatomy For Sculptors<br><a href="https://sarorobat.github.io/">sarorobat.github.io</a> · وبلاگِ پیکرتراشی: zadrock2020.blogfa.com</footer>
+
+<script>
+const PAGES = [
+ {k:'', toc:'جلد', h:`<div class="cover-p">
+   <div class="ser">کتابخانهٔ پیکرتراش — دفتر سوم · The Sculptor's Library — Volume III</div>
+   <div class="big">آناتومی برای مجسمه‌سازان</div>
+   <div class="big-en">Anatomy for Sculptors — Understanding the Human Figure</div>
+   <div class="rule"></div>
+   <div class="auth">اولدیس زارینش (Uldis Zarins) — با همکاری ساندیس کوندراتس (Sandis Kondrats)</div>
+   <div class="tr">معرفی، گزیدهٔ مفاهیم کلیدی و برگردان دوزبانه:<br><b>محمود کهنسال ساروکلایی (سارو)</b> — مجسمه‌ساز و پیکرتراش<br>نخستین انتشارِ اثر: ریگا، ۲۰۱۴ (حدود ۲۲۰ صفحه)</div>
+   <div class="tr" style="margin-top:16px;font-size:.85rem;color:#8a6d1f">ورق بزن، مثل کتابِ کاغذی — با دکمه‌ها، لبه‌های کتاب یا کلیدهای جهت</div>
+ </div>`},
+ {k:'کتاب در یک نگاه | The Book at a Glance', toc:'کتاب در یک نگاه', h:`
+   <table>
+     <tr><td><b>عنوان</b></td><td>Anatomy for Sculptors: Understanding the Human Figure — «آناتومی برای مجسمه‌سازان: شناخت پیکر انسان»</td></tr>
+     <tr><td><b>نویسندگان</b></td><td>اولدیس زارینش (Uldis Zarins)، مجسمه‌ساز — با همکاری ساندیس کوندراتس (Sandis Kondrats)</td></tr>
+     <tr><td><b>نخستین انتشار</b></td><td>ریگا، لاتویا — ۲۰۱۴ (ویراست‌های تازه‌تر ادامه یافته است)</td></tr>
+     <tr><td><b>حجم</b></td><td>حدود ۲۲۰ صفحه؛ سرشار از تصویرهای رندرشدهٔ سه‌بعدی و شکل‌های مقایسه‌ای</td></tr>
+     <tr><td><b>روش</b></td><td>تصویرمحور: اکورشهٔ سه‌بعدی، خطوط مقطع، کدگذاری رنگی، مقایسهٔ لایه‌به‌لایهٔ استخوان، ماهیچه و سطح پوست</td></tr>
+     <tr><td><b>دنبالهٔ مجموعه</b></td><td>«Anatomy of Facial Expression»، «Form of the Head and Neck»، «Arm and Hand in Motion» — همراه سکوی آموزش ویدیویی و ابزار مرجع سه‌بعدی (3D REF)</td></tr>
+     <tr><td><b>مخاطبان حرفه‌ای</b></td><td>استودیوهای Fortiche Prod. (ساخت کاراکترهای سریال «Arcane»)، Riot Games و Id Software — به گواهی نقدهای منتشرشده در سایت رسمی</td></tr>
+   </table>`},
+ {k:'یادداشت انتشار — ۱ و ۲', toc:'یادداشت انتشار', h:`
+   <p><b>۱. وضعیت حقوقی:</b> برخلاف دفتر نخست سلسله (پل ریشر، ۱۸۹۰، در مالکیت عمومی)، اثر حاضر اثری نو و محفوظ‌الحق است و تمام حقوق متن و تصاویر آن برای نویسندگان و ناشر رسمی محفوظ است (© Anatomy For Sculptors). بنابراین این دفتر، بازنشر کتاب نیست؛ «معرفی، گزارش مطالعاتی و گزیدهٔ بازنویسی‌شدهٔ دوزبانه از مفاهیم» است، با ذکر منبع کامل و ارجاع خواننده به منابع رسمی.</p>
+   <p><b>۲. ماهیت کار:</b> مفاهیمِ گزیده در این نوشتار با قلم و بیان خودِ مترجم بازنویسی و ترجمهٔ آزاد شده‌اند، نه انتقال تحت‌اللفظی متن اصل؛ هدف، راهنمایی هنرجوی فارسی‌زبان برای مطالعهٔ اصل کتاب است، نه جانشین‌شدن آن.</p>`},
+ {k:'یادداشت انتشار — ۳ و ۴', toc:'', h:`
+   <p><b>۳. تصاویر:</b> هیچ تصویری از کتاب یا پیج رسمی بازنشر نشده است؛ برای تصاویر و نمونه‌صفحه‌ها به منابع رسمی (سایت و اینستاگرام رسمی) ارجاع می‌شود. عکس‌های این دفتر از کارگاه و آثار خود مترجم است.</p>
+   <p><b>۴. سلسله:</b> دفتر نخست به «آناتومی هنری» پل ریشر (۱۸۹۰) و دفتر دوم به روش مکتب روسی اختصاص داشت؛ این دفتر سوم، از نسل نوِ مراجعِ دیجیتال سخن می‌گوید.</p>`},
+ {k:'پیشگفتار — مطلعِ سپاس', toc:'پیشگفتار (فارسی)', h:`
+   <p>آناتومی، دستور زبانِ پیکرتراشی است. مجسمه‌ساز اگر ساختار درونِ بدن را نشناسد، چشمش تنها ظاهر را می‌بیند و دستش به سطحی ماندگار نمی‌رسد. سال‌هاست که در کارگاهم — با سنگ، گِل و برنز — هر روز بیش از پیش درمی‌یابم که فرمِ خوب از «دانستن» می‌زاید، نه از شانس. در دفتر نخست این کتابخانه، با «آناتومی هنری» پل ریشر هم‌سفر شدید؛ اثرِ پزشکی و پیکرتراشی سدهٔ نوزدهم که چشمِ هنرمند را به کالبد می‌خواند. در دفتر دوم، روش مکتب روسی را دیدیم؛ مکتبی که آناتومی را به تمرین ساختنی و آموزش‌دادنی بدل می‌کند. اینک در دفتر سوم، از نسلی دیگر سخن می‌گویم: کتابی که از دل کارگاه بیرون آمد، نه از دل دانشکدهٔ پزشکی — و شاید به همین دلیل، با زبانِ ما مجسمه‌سازها آشناتر است.</p>
+   <p>نویسنده، اولدیس زارینش، مجسمه‌ساز لاتویایی است؛ هنرجویی که — به روایت خودِ پروژه — در میانهٔ کار با پیکر، تازه فهمید اطلس‌های آناتومی برای پزشکان نوشته شده‌اند، نه برای ما: پر از نام و شرح، اما تهی از تصویری که چشمِ پیکرتراش ببیند و دستش بفهمد. او و همکارش ساندیس کوندراتس، به‌جای شکایت، به ساخت پاسخ دادند: کتابی که در آن فرمِ بدن با تصویرهای سه‌بعدی، خطوط مقطع و کدگذاری رنگی نشان داده می‌شود؛ همان کتابی که امروز در میز کار استودیوهای بزرگ بازی‌سازی و انیمیشن جهان هم دیده می‌شود.</p>`},
+ {k:'تقدیم', toc:'تقدیم', h:`
+   <blockquote><p><b>به پدر و مادر عزیزم؛ که چراغِ راهِ من‌اند، روشنایی و گرمای وجودم.</b></p><p><b>و به سوسن و ارس عزیزم؛ که در تمام میدان‌های سخت کنارم بودند و پاره‌های تنِ من‌اند.</b></p></blockquote>
+   <p>هرچه می‌سازم از گرمای ایشان است، و هرچه می‌دانم ریشه در مهربانی‌شان دارد. و چنان‌که در دفتر نخست گفتم، من هیچ استادی نداشتم؛ این کتابخانه را برای همهٔ آن‌ها نوشته‌ام که امروز — همانند دیروزِ من — استادی کنارشان نیست، اما عشقشان هست.</p>`},
+ {k:'Preface — A Word of Gratitude', toc:'Preface (English)', en:true, h:`
+   <p>Anatomy is the grammar of sculpting. Without knowing the structure beneath the skin, the eye sees only appearances and the hand never reaches a form that lasts. The first volume of this library travelled with Paul Richer's 1890 <em>Artistic Anatomy</em>; the second explored the Russian school's constructive method. This third volume speaks of a new generation: a book born inside a sculptor's workshop, not a medical faculty — and perhaps for that very reason, closer to our language as sculptors.</p>
+   <p>The author, Uldis Zarins, is a Latvian sculptor who — as the project itself recounts — discovered mid-career that anatomy atlases are written for physicians, not for us: rich in names and descriptions, yet poor in images the sculptor's eye can truly see. Together with Sandis Kondrats he answered by building rather than complaining: a book where the forms of the body are shown through 3D-rendered visuals, cross-contour lines and color-coding — a book whose pages can today be found on the desks of major game and animation studios.</p>
+   <p>But before anything else, I dedicate this volume to my dear parents — <b>the lamp of my path, the light and warmth of my being</b>; and to my dear Sosan and Aras, <b>who stood beside me through every hard-fought field — parts of my own body and soul</b>. Whatever I build flows from their warmth, and whatever I know is rooted in their kindness. As I said in the first volume: I never had a master; this library is written for all those who today have no master beside them — but do have love.</p>`},
+ {k:'چکیده', toc:'چکیده (فارسی)', h:`
+   <p>«آناتومی برای مجسمه‌سازان» نخستین بار در سال ۲۰۱۴ در ریگا منتشر شد؛ حدود ۲۲۰ صفحه، سرشار از تصویر، و نوشته‌شده از زاویهٔ دید یک مجسمه‌ساز. کتاب به‌جای شرح پزشکی، «فرم» را موضوع اصلی می‌گیرد: نشان می‌دهد استخوان‌ها و ماهیچه‌ها چگونه فرم‌های بیرونی بدن را می‌سازند، کدام نشانه‌ها همیشه زیر پوست پیدا هستند، و چگونه باید توده‌های بزرگ را پیش از جزئیات بنا کرد. این دفتر، روش کتاب را گزارش می‌کند، شش مفهوم کلیدی آن را به فارسی و انگلیسی بازنویسی می‌کند، تجربهٔ کاربردشان را از کارگاه خودِ مترجم می‌آورد و راه دسترسی به کتاب اصل و منابع رسمی را نشان می‌دهد.</p>`},
+ {k:'Abstract', toc:'Abstract (English)', en:true, h:`
+   <p><em>Anatomy for Sculptors</em> was first published in Riga in 2014: some 220 pages, dense with images, written from a sculptor's point of view. Instead of medical description it takes <em>form</em> as its subject — how bones and muscles build the body's outer shapes, which landmarks always remain visible under the skin, and how the big masses must be built before any detail. This volume reports the book's method, renders six of its key concepts bilingually in the translator's own words, brings the translator's studio experience of applying them, and points the Persian-speaking student to the original book and official sources.</p>`},
+ {k:'روش کتاب: دیدن به‌جای حفظ‌کردن', toc:'روش کتاب (فارسی)', h:`
+   <p>فرق بنیادی این کتاب با اطلس‌های پزشکی در گزینش پرسش است: پزشک می‌پرسد «این ماهیچه چه می‌کند؟»، اما پیکرتراش می‌پرسد «این ماهیچه چه شکلی است و زیر پوست کجا دیده می‌شود؟». کتاب از همین‌جا آغاز می‌کند: هر ناحیهٔ بدن را ابتدا در حالت «لخت و ساده» نشان می‌دهد — توده‌های بزرگ، جهت فرم، سطح‌بندی — و سپس لایه‌به‌لایه می‌رود: استخوان، ماهیچه، چربی، و در پایان پوستی که همهٔ این‌ها را در خود پنهان می‌کند. تصویرها سه‌بعدی رندر شده‌اند تا چشم بتواند دور فرم بچرخد؛ و خطوط مقطع — امضای بصری کتاب — روی سطح می‌نشینند تا برجستگی و فروافتادگی را پیش از دست، در چشم بپروانند.</p>
+   <p>نکتهٔ دیگری که برای ما مجسمه‌سازها جان دارد: کتاب از «حفظ‌کردن» سخن نمی‌گوید؛ از «مقایسه» سخن می‌گوید. تناسبات را نه با عدد مطلق، که نسبت به هم می‌آموزد؛ ماهیچه‌ها را نه به نام، که به رفتار — مبدأ و پیوند، انقباض و آسایش — می‌شناساند؛ و در هر فصل یادآور می‌شود که آناتومی مقصود نیست، وسیله است: وسیله‌ای برای ساختن فرمی که حقیقت داشته باشد.</p>`},
+ {k:'The Method: Seeing Instead of Memorizing', toc:'The Method (English)', en:true, h:`
+   <p><em>The fundamental difference lies in the question: the physician asks "what does this muscle do?", while the sculptor asks "what shape is it, and where does it show under the skin?". The book starts there — presenting each region first in its big, simplified masses, then layer by layer: bone, muscle, fat, and finally the skin that hides them all. Rendered in 3D, the visuals let the eye walk around the form; cross-contour lines rest upon the surface so that bump and hollow are approved by the eye before the hand. And nothing is asked to be memorized: proportions are learned by relative comparison, muscles by their behaviour — and anatomy is always the means, never the end.</em></p>`},
+ {k:'سه نسل، سه رویکرد | Three Generations, Three Approaches', toc:'سه نسل، سه رویکرد', h:`
+   <table>
+     <tr><td> </td><td><b>دفتر نخست: ریشر (۱۸۹۰)</b></td><td><b>دفتر دوم: مکتب روسی</b></td><td><b>دفتر سوم: زارینش (۲۰۱۴)</b></td></tr>
+     <tr><td><b>زادگاه</b></td><td>پاریس، دانشکدهٔ پزشکی و آکادمی</td><td>آکادمی‌های هنر روسیه</td><td>ریگا، از دل کارگاه مجسمه‌سازی</td></tr>
+     <tr><td><b>رویکرد</b></td><td>توصیفی-علمی: فرم‌های بیرونی بدن در سکون و حرکت</td><td>ساخت‌گرا-آموزشی: ساخت پیکر از توده‌ها و تمرین‌های منظم</td><td>تصویری-کاربردی: رندر سه‌بعدی، مقطع، رنگ؛ پاسخ سریع به پرسش فرم</td></tr>
+     <tr><td><b>زبان بصری</b></td><td>لوح‌های چاپ سنگی</td><td>طرح و گچ‌کاری آموزشی</td><td>تصویر دیجیتال و خطوط مقطع رنگی</td></tr>
+     <tr><td><b>برای چه کسی</b></td><td>پایهٔ کلاسیک؛ مرجع تاریخی</td><td>هنرجوی منظم آکادمی</td><td>پیکرتراش امروز؛ کنار میز کار و نرم‌افزار</td></tr>
+   </table>
+   <p>این سه دفتر رقیب هم نیستند؛ سه نسل از یک درخت‌اند. ریشر به ما «چرا»ی فرم را آموخت، مکتب روسی «چگونه ساختن» را، و زارینش «چگونه دیدن» را — و پیکرتراشِ امروز به هر سه نیاز دارد: پایهٔ کلاسیک، تمرین ساختاری، و چشمی که با تصویر امروز عادت کند.</p>
+   <div class="en"><p>These three volumes are not rivals but three generations of one tree: Richer taught the "why" of form, the Russian school "how to build", and Zarins "how to see" — and today's sculptor needs all three.</p></div>`},
+ {k:'گزیدهٔ مفاهیم کلیدی — ۱ از ۶', toc:'مفاهیم کلیدی (۶ ورق)', h:`
+   <h2>۱. فرمِ بزرگ پیش از جزئیات — Big Form First</h2>
+   <p>نخستین درسِ کتاب این است که مجسمه از توده‌های بزرگ آغاز می‌شود، نه از جزئیات. آناتومی برای پیکرتراش فهرستِ نام‌ها نیست؛ نقشهٔ فرم است. اگر قفسهٔ سینه، لگن و زاویهٔ شانه را درست بنشانی، پیکر «می‌ایستد»؛ و اگر نه، هیچ ماهیچه‌ای آن را نجات نمی‌دهد. جزئیات، طلاکاریِ بنایی است که نخست باید دیوارش راست باشد — پس پیش از هر خط کوچک، سه تودهٔ بزرگ سر، سینه‌کف و لگن را ببند و نسبت‌شان را وارسی کن.</p>
+   <div class="en"><p>The first lesson: sculpture begins with big masses, not details. Anatomy for the sculptor is not a list of names but a map of form. Set the ribcage, pelvis and shoulder angles correctly and the figure stands; no muscle can save a broken structure. Details are gilding — the wall must be true first.</p></div>`},
+ {k:'گزیدهٔ مفاهیم کلیدی — ۲ از ۶', toc:'', h:`
+   <h2>۲. نشانه‌های استخوانی؛ میخ‌های نقشهٔ بدن — Bony Landmarks</h2>
+   <p>زیر پوستِ هر بدن، چند نقطهٔ استخوانی همیشه پیدا است: برجستگی پیشانی و ابرو، تیغهٔ ترقوه، زائدهٔ آرنج، تاجِ لگن، قوزک‌ها. این نشانه‌ها در چاق و لاغر، در پیر و جوان و در هر حالتی سر جای خود می‌مانند و پیکرتراش از آن‌ها مانند میخ‌های نقشه‌برداری استفاده می‌کند: نخست این نقاط را روی گِل یا سنگ می‌گذارد، سپس میان‌شان را با ماهیچه و نرمی پر می‌کند. کسی که نشانه‌ها را بلد باشد، هرقدر هم مدل بجنبد، راهش را گم نمی‌کند.</p>
+   <div class="en"><p>Beneath every skin, certain bony points stay visible: the brow ridge, the clavicle's edge, the elbow, the pelvis crest, the ankles. These landmarks hold steady in every body type and every pose; the sculptor uses them like surveyor's stakes — first set them on clay or stone, then fill the space between with muscle and softness. Whoever knows the landmarks never loses the way, however much the model moves.</p></div>`},
+ {k:'گزیدهٔ مفاهیم کلیدی — ۳ از ۶', toc:'', h:`
+   <h2>۳. ماهیچه؛ پیکرتراشِ پوست — Muscle as the Sculptor of the Surface</h2>
+   <p>ماهیچه‌ها پیکرتراشانی زیر پوست‌اند: از استخوانی به استخوانِ دیگر می‌روند و هر گاه منقبض می‌شوند، برجستگی و کششِ سطح را عوض می‌کنند. شناخت مبدأ و پیوندِ هر ماهیچه به هنرجو می‌گوید چرا یک سطح در این حالت صاف و در آن حالت برآمده است؛ چرا پیچِ آرنج یک رشتهٔ باریک نشان می‌دهد و چرا پهلو در خم‌شدن، توده‌ای دیگر می‌شود. در کار مجسمه، به نام ماهیچه کمتر نیازی داری؛ به رفتارش نیاز داری — ماهیچه‌ای که «کار می‌کند» فرم می‌دهد، و ماهیچه‌ای که آسوده است فرم دیگری.</p>
+   <div class="en"><p>Muscles are sculptors beneath the skin: running from bone to bone, each contraction reshapes the surface's swell and pull. Knowing a muscle's origin and insertion tells the student why one plane flattens here and bulges there — and in sculpture you rarely need the muscle's name; you need its behaviour: a working muscle gives one form, a resting one another.</p></div>`},
+ {k:'گزیدهٔ مفاهیم کلیدی — ۴ از ۶', toc:'', h:`
+   <h2>۴. تناسبات نسبی؛ خط‌کشِ چشم — Comparative Proportions</h2>
+   <p>تناسبات در این کتاب با مقایسهٔ نسبی آموخته می‌شود: بلندیِ صورت را با واحدِ سر می‌سنجی، پهنای سینه را به بلندیِ تنه نسبت می‌دهی، و هر اندازه را نه با عدد، که با همسایگی‌اش به یاد می‌سپاری. فایدهٔ این روش برای پیکرتراش روشن است: مدل همیشه در دسترس نیست، اما «نسبت‌ها» در ذهن می‌مانند و در هر مقیاسی — از تندیسِ دستی تا بنای یادمانی — با تو می‌آیند. تناسبات از دور و نزدیک و از بالا و پایین خوانده می‌شوند؛ پیکری که فقط از یک دید درست است، هنوز تمام نشده است.</p>
+   <div class="en"><p>Proportions are taught by relative comparison: the face measured in head-units, the chest's width against the torso's height, every size remembered by its neighbours rather than by numbers. Ratios stay in the mind and travel with you at any scale — and a figure correct from one viewpoint only is not yet finished.</p></div>`},
+ {k:'گزیدهٔ مفاهیم کلیدی — ۵ از ۶', toc:'', h:`
+   <h2>۵. خط مقطع؛ راه رفتن روی فرم — Cross-Contours</h2>
+   <p>یکی از امضاهای بصری کتاب، خطوط مقطعی است که مانند حلقه‌ها دور فرم می‌پیچند. این خطوط چشم را وادار می‌کنند فرم را «بپیماید»: از این سوی سینه بالا برود، از درهٔ زیر سینه پایین بیاید و بر شانه برگردد. هنرجویی که با خط مقطع فکر کند، پیش از آنکه دست بزند، می‌داند سطح کجا برمی‌گردد و کجا می‌شکند؛ و همین یک مهارت، تفاوتِ میان سطحِ مرده و فرمِ زنده است. تمرین سادهٔ من: روی هر طرح، چند خط مقطع با مداد بکش تا ببینی چشمِ تو فرم را می‌خواند یا هنوز فقط کانتور بیرونی را دنبال می‌کند.</p>
+   <div class="en"><p>The book's visual signature: cross-contour lines wrapping around the form like rings, forcing the eye to climb the surface — up one side, down the valley, back over the shoulder. Thinking in cross-contours means knowing where the plane turns before the hand ever moves; the difference, in short, between a dead surface and a living form.</p></div>`},
+ {k:'گزیدهٔ مفاهیم کلیدی — ۶ از ۶', toc:'', h:`
+   <h2>۶. حرکت؛ فرمی که نفس می‌کشد — Motion</h2>
+   <p>بدن در سکون نمی‌ماند: هر حرکت، شکل ماهیچه‌ها را می‌گرداند، پوست را می‌کشد و توزیعِ برجستگی‌ها را عوض می‌کند. کتاب فرم‌های اصلی بدن را در چرخش، خم‌شدن و کشش نشان می‌دهد تا پیکرتراش از «ایستادهٔ خشک و متقارن» دل بکند و تعادل و ریتم را ببیند: خطی که از سر تا پا می‌رود، وزنی که از یک لگن به پای دیگر می‌گذرد، و پیچشِ تنه که به پیکر جان می‌دهد. تندیسِ زنده از تندیسِ دست‌وپاچلفتی دقیقاً از همین‌جا جدا می‌شود.</p>
+   <div class="en"><p>The body never rests: every motion turns the muscles, stretches the skin, redistributes the swells. The book shows the body's main forms in rotation, bending and stretch — teaching the sculptor to leave the stiff, symmetric stance and to see balance and rhythm: the line running head to foot, the weight passing from one pelvis to the other leg, the torso's twist that gives the figure its life.</p></div>`},
+ {k:'از کارگاه سارو', toc:'از کارگاه سارو (فارسی)', h:`
+   <p>این اصل‌ها در کارگاه من به سه قاعدهٔ ساده بدل شده‌اند. نخست: پیش از هر چیز، «اسکلتِ فرم» را می‌چینم — در گِل، با توده‌های بزرگ؛ چون هر ساعت که صرف درست نشاندن سینه و لگن کنم، سه روز کارِ بعدی را نجات می‌دهد. دوم: نشانه‌های استخوانی را زود و قطعی می‌گذارم؛ در نقاشی می‌توان پاک کرد، اما سنگ بخشیده و فراموش نمی‌کند — هر نقطه‌ای که امروز غلط بگذارم، فردا باید با دلِ سنگ کنار بیایم. سوم: مقایسه را هرگز به یک دید نسپارم؛ پیکر را می‌چرخانم، از آینه می‌بینم، از دور می‌بینم — همان کاری که خطوط مقطعِ کتاب با چشمِ ذهنی‌ام می‌کنند.</p>
+   <p>توصیهٔ من به هنرجوی ایرانی نیز همین است: آناتومی را حفظ نکنید؛ ببینید. کتاب را با آینه بخوانید، با کالبدِ گلی، با نگاهِ ساعتی به خودِ بدن و حرکت آدم‌ها. هر فصل را که خواندید، همان را در گِل بسازید — حتی بد و کوتاه؛ دستِ شما تنها از راه ساختن، زبانِ چشم را می‌فهمد.</p>`},
+ {k:"From Saro's Workshop", toc:'', en:true, h:`
+   <p><em>In my studio these principles become three rules: build the skeleton of form first — in clay, with big masses; set the bony landmarks early and firmly, for stone forgives nothing; and never trust a single viewpoint — turn the figure, check it in a mirror, view it from afar. And my advice to the student: do not memorize anatomy — see it. Read with a mirror, a clay écorché, and long looking at real bodies; then build each chapter in clay, however briefly. The hand learns the eye's language only by making.</em></p>`},
+ {k:'از کارگاه سارو | تصاویر', toc:'گالری کارگاه', h:`
+   <img src="https://sarorobat.github.io/media/works/bale-clay-bust-large.jpg" alt="گِل‌رُخ سردیس در کارگاه سارو — مرحلهٔ توده‌های بزرگ پیش از جزئیات">
+   <div class="cap">گِل‌رُخ سردیس در همان مرحلهٔ «توده‌های بزرگ» — جایی که هنوز هیچ جزئیاتی نیست، اما سر روی شانه، و شانه روی سینه، درست نشسته است.</div>
+   <img src="https://sarorobat.github.io/media/works/bale-saro-working.jpg" alt="استاد سارو در کارگاه مجسمه‌سازی — حجاری و پیکرتراشی" style="margin-top:16px">
+   <div class="cap">استاد سارو در کارگاه — جایی که این دفترها نوشته می‌شوند و اصل‌ها، سنگ می‌شوند.</div>`},
+ {k:'راه دسترسی و یک آرزو', toc:'راه دسترسی و یک آرزو (فارسی)', h:`
+   <p>کتاب اصل و ویراست‌های تازهٔ آن از طریق سایت رسمی anatomy4sculptors.com در دسترس است؛ مقاله‌های رایگان وبلاگ همان سایت (از آناتومی جمجمه تا ساختار صورت) برای آشنایی با روشِ کتاب، آغازِ بسیار خوبی‌اند، و پیج رسمی @anatomy4sculptors در اینستاگرام نیز مرتباً تصویرهای آموزشی منتشر می‌کند. برای هنرجوی ایرانی، دسترسی مستقیم به کتاب چاپی دشوار است؛ همین دلیل، وجود این کتابخانهٔ دوزبانه را توجیه می‌کند.</p>
+   <p>و آرزوی من روشن است: روزی ترجمهٔ کاملِ فارسیِ مجازِ این اثر به دست هنرجویان کشورم برسد. چنین کاری تنها با گرفتن حقوق ترجمه از نویسندگان و ناشر رسمی ممکن است؛ اگر ناشری در ایران بخواهد، من با کمال میل و با تمام تجربهٔ کارگاهی‌م مترجم این پروژه باشم. تا آن روز، این گزیده‌ها و دفترهای پیشینِ کتابخانهٔ پیکرتراش، پلی‌اند به سوی آن ساحل.</p>`},
+ {k:'How to Reach the Book — and a Wish', toc:'', en:true, h:`
+   <p><em>The original book and its newer editions are available through the official site, anatomy4sculptors.com; the site's free blog articles and the official Instagram @anatomy4sculptors are an excellent start. And my wish is clear: that one day an authorized, complete Persian translation reaches the students of my country — a project that requires translation rights from the authors and publisher; should an Iranian publisher step forward, I would gladly serve as its translator with all my studio experience. Until that day, these digests and the earlier volumes of this library are a bridge toward that shore.</em></p>`},
+ {k:'منابع | Sources', toc:'منابع', h:`
+   <ol>
+     <li>Zarins, Uldis — with Sandis Kondrats. <em>Anatomy for Sculptors: Understanding the Human Figure</em>. Riga, 2014 (≈ ۲۲۲ صفحه)؛ مدخل Google Books.</li>
+     <li>Anatomy For Sculptors® — وب‌سایت رسمی: anatomy4sculptors.com (کتاب‌ها، مقاله‌های رایگان وبلاگ، سکوی آموزش ویدیویی، ابزار 3D REF).</li>
+     <li>اینستاگرام رسمی: instagram.com/anatomy4sculptors (بیش از ۲۲۰ هزار دنبال‌کننده) — و پیج نویسنده: instagram.com/uldis.zarins333</li>
+     <li>نقدهای منتشرشده در سایت رسمی — Ladislas Gueros (سرپرست مدل‌سازی کاراکتر، Fortiche Prod. دربارهٔ سریال «Arcane»)، Jason Martin (هنرمند کاراکتر، Id Software)، Arda Koyuncu (مدیر خلاق، Riot Games).</li>
+     <li>دفتر نخست سلسله — برگردان دوزبانهٔ «آناتومی هنری» پل ریشر (۱۸۹۰): zadrock2020.blogfa.com/post/18</li>
+     <li>دفتر دوم سلسله — آناتومی و شناخت بدن به روش مکتب روسی: zadrock2020.blogfa.com/post/19</li>
+     <li>تصاویر این دفتر: کارگاه و آثار محمود کهنسال ساروکلایی (سارو) — sarorobat.github.io</li>
+   </ol>`},
+ {k:'', toc:'پشت جلد', h:`<div class="cover-p">
+   <div class="ser">کتابخانهٔ پیکرتراش — دفتر سوم</div>
+   <div class="rule"></div>
+   <div class="tr" style="margin-top:0">معرفی، گزیدهٔ دوزبانه و گزارش مطالعاتی برای عاشقان پیکرتراشی<br>به اهتمام <b>محمود کهنسال ساروکلایی (سارو، مجسمه‌ساز و پیکرتراش)</b><br>۱۰ آبان ۱۴۰۵</div>
+   <div class="rule"></div>
+   <div class="tr" style="font-size:.95rem">این نوشتار بخشی از پروندهٔ آموزشی آناتومی مجسمه‌سازی<br>در وبلاگ و سایت سارو است.</div>
+   <div class="tr" style="margin-top:14px;font-size:.9rem">
+     <a href="post-20.html">متنِ کاملِ این دفتر ↗</a> ·
+     <a href="digital.html">قفسهٔ کتابخانهٔ ورق‌خور ↗</a> ·
+     <a href="https://anatomy4sculptors.com/" rel="noopener">منبعِ رسمیِ اثر ↗</a>
+   </div>
+ </div>`}
+];
+
+const pg = document.getElementById('pg'), fx = document.getElementById('flipfx'),
+      cnt = document.getElementById('count'), dots = document.getElementById('dots'),
+      bnext = document.getElementById('next'), bprev = document.getElementById('prev'),
+      toc = document.getElementById('toc'), toclist = document.getElementById('toclist');
+let cur = 0, busy = false;
+
+PAGES.forEach((p, i) => {
+  const d = document.createElement('button');
+  d.className = 'dot'; d.setAttribute('aria-label', 'ورق ' + (i + 1));
+  d.addEventListener('click', () => goto_(i));
+  dots.appendChild(d);
+  if (p.toc) {
+    const li = document.createElement('li');
+    li.textContent = p.toc + ' — ورقِ ' + (i + 1);
+    li.addEventListener('click', () => { toc.classList.remove('open'); goto_(i); });
+    toclist.appendChild(li);
+  }
+});
+
+function render() {
+  const p = PAGES[cur];
+  pg.innerHTML = (p.k ? '<div class="k">' + p.k + '</div>' : '') + p.h;
+  pg.scrollTop = 0;
+  cnt.textContent = 'ورقِ ' + (cur + 1) + ' از ' + PAGES.length;
+  bprev.disabled = cur === 0;
+  bnext.disabled = cur === PAGES.length - 1;
+  [...dots.children].forEach((d, i) => d.classList.toggle('on', i === cur));
+}
+function goto_(i) {
+  if (busy || i === cur || i < 0 || i >= PAGES.length) return;
+  busy = true;
+  fx.classList.remove('turn'); void fx.offsetWidth; fx.classList.add('turn');
+  setTimeout(() => { cur = i; render(); }, 240);
+  setTimeout(() => { fx.classList.remove('turn'); busy = false; }, 520);
+}
+bnext.addEventListener('click', () => goto_(cur + 1));
+bprev.addEventListener('click', () => goto_(cur - 1));
+document.getElementById('zL').addEventListener('click', () => goto_(cur + 1));
+document.getElementById('zR').addEventListener('click', () => goto_(cur - 1));
+document.getElementById('tocbtn').addEventListener('click', () => toc.classList.add('open'));
+toc.addEventListener('click', e => { if (e.target === toc) toc.classList.remove('open'); });
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') toc.classList.remove('open');
+  if (e.key === 'ArrowLeft') goto_(cur + 1);
+  if (e.key === 'ArrowRight') goto_(cur - 1);
+});
+let tx = null;
+document.getElementById('book').addEventListener('touchstart', e => { tx = e.touches[0].clientX; }, {passive: true});
+document.getElementById('book').addEventListener('touchend', e => {
+  if (tx === null) return;
+  const dx = e.changedTouches[0].clientX - tx;
+  if (dx < -45) goto_(cur + 1); else if (dx > 45) goto_(cur - 1);
+  tx = null;
+}, {passive: true});
+render();
+</script>
+</body>
+</html>

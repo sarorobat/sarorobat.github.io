@@ -103,6 +103,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text
 
 <script>
 const BOOKS = [
+ {src:'anatomy.html', t:'آناتومی برای مجسمه‌سازان — پنجرهٔ ورق‌خور ✦', s:'ویژه — برگردان دوزبانهٔ هنرمند (زارینش، ۲۰۱۴) — ورق‌به‌ورق', c:'cstar', star:true, ext:true},
  {src:'post-11.html', t:'وازاری؛ کتابی که تاریخ هنر را آغاز کرد', s:'کتابخانهٔ پیکرتراش ۱ — کلاسیک', c:'c1'},
  {src:'post-12.html', t:'چلینی؛ رسالهٔ مجسمه‌سازی و شبِ پرسیوس', s:'کتابخانهٔ پیکرتراش ۲ — کلاسیک', c:'c1'},
  {src:'post-13.html', t:'پلینی و لئوناردو؛ از گاو مایرون تا پاراگون', s:'کتابخانهٔ پیکرتراش ۳ — کلاسیک', c:'c1'},
@@ -141,6 +142,7 @@ const reader = document.getElementById('reader'), rf = document.getElementById('
       rc = document.getElementById('rcount'), rl = document.getElementById('rloading');
 let cur = -1;
 function openBook(i){
+  if (BOOKS[i].ext) { window.open(BOOKS[i].src, '_blank'); return; }
   cur = i;
   rt.textContent = BOOKS[i].t;
   rf.src = BOOKS[i].src;
